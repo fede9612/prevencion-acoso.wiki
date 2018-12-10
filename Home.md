@@ -1,1 +1,1 @@
-Welcome to the prevencion-acoso wiki!
+[Punto 5](https://github.com/fede9612/prevencion-acoso/wiki/Punto-5)
