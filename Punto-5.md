@@ -7,3 +7,6 @@ En el caso de este proyecto ubicamos dichas User Stories en un Backlog, luego de
 ## Criterios de aceptación
 
 Los criterios de aceptación son los requisitos mínimos que se deben cumplir para que se considere finalizada una issue.
+
+## Estimación
+La Estimación es la dificultad que tiene una issue para llevarse a cabo por un equipo de trabajo o una única persona. 
