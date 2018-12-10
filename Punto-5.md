@@ -10,3 +10,6 @@ Los criterios de aceptación son los requisitos mínimos que se deben cumplir pa
 
 ## Estimación
 La Estimación es la dificultad que tiene una issue para llevarse a cabo por un equipo de trabajo o una única persona. 
+
+## Integración continua
+La integración continua es la estrategia de hacer integraciones automáticas a un proyecto lo antes posible para poder resolver ciertos problemas como por ejemplo bugs. Con integración queremos decir compilar y ejecutar pruebas automáticamente. En nuestro proyecto estamos usando una herramienta llamada Travis.
